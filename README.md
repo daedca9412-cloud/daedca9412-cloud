@@ -1,16 +1,70 @@
-## Hi there 👋
+# ¡Hola! Soy Daniel Eduardo Castiblanco 👋
 
-<!--
-**daedca9412-cloud/daedca9412-cloud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Ingeniero Electrónico | Data Analytics | Business Intelligence
 
-Here are some ideas to get you started:
+Soy Ingeniero Electrónico interesado en el análisis de datos, la visualización de información y el desarrollo de soluciones tecnológicas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Me enfoco en transformar datos en información útil mediante herramientas de análisis, programación y Business Intelligence. También tengo experiencia desarrollando proyectos de visión artificial, reconocimiento facial y automatización.
+
+---
+
+## 🛠️ Tecnologías y herramientas
+
+**Análisis de datos y Business Intelligence**
+- Microsoft Power BI
+- DAX
+- Power Query
+- Microsoft Excel avanzado
+- VBA y macros
+
+**Programación y desarrollo**
+- Python
+- SQL
+- Git y GitHub
+- Jupyter Notebook
+
+**Ingeniería electrónica**
+- OpenCV
+- Raspberry Pi
+- ESP32
+- Sistemas de control y automatización
+
+---
+
+## 📂 Proyectos destacados
+
+### 1. PowerBI-Northwind
+Análisis comercial y visualización de datos utilizando Power BI y la base de datos Northwind.
+
+[Ver proyecto](https://github.com/daedca9412-cloud/PowerBI-Northwind)
+
+### 2. ETL Movies Pipeline
+Desarrollo de un pipeline ETL en Python para el procesamiento y análisis de datos de películas y calificaciones.
+
+[Ver proyecto](https://github.com/daedca9412-cloud/etl-movies-pipeline)
+
+### 3. FaceAccess
+Sistema de control de acceso mediante reconocimiento facial desarrollado con Python y OpenCV.
+
+[Ver proyecto](https://github.com/daedca9412-cloud/FaceAccess)
+
+---
+
+## 🎯 Áreas de interés
+
+- Análisis de datos y Business Intelligence.
+- Visualización y exploración de datos.
+- Automatización de procesos.
+- Desarrollo de soluciones tecnológicas.
+- Inteligencia artificial y visión artificial.
+
+---
+
+## 📫 Contacto
+
+- **GitHub:** [daedca9412-cloud](https://github.com/daedca9412-cloud)
+- **LinkedIn:** [Mi perfil profesional](https://www.linkedin.com/in/daniel-eduardo-castiblanco-chacon-6427ba14a/)
+
+---
+
+*Siempre aprendiendo, desarrollando proyectos y explorando nuevas tecnologías.*
